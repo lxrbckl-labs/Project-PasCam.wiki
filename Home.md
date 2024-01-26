@@ -3,7 +3,7 @@
 usbname="sda1";
 filepath="data";
 
-discordToken="";
+discordToken="<insert>";
 
 
 
