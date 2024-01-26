@@ -7,7 +7,6 @@ project="project-pascam";
 pDiscordToken="";
 
 
-
 if [ ! -e $filepath ]; then
 
    sudo mkdir $filepath;
