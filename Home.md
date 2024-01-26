@@ -4,7 +4,7 @@ usb="sda1";
 filepath="data";
 project="project-pascam";
 
-discordToken="";
+pDiscordToken="";
 
 
 
@@ -17,7 +17,7 @@ fi
 
 
 sudo mount "/dev/"$usb $filepath
-sudo docker run -e discordToken=$discordToken -v $filepath:$filepath $project
+sudo docker run -e discordToken=$pDiscordToken -v $filepath:$filepath $project
 ```
 *`Why this particular method is important`*
 
