@@ -1,23 +1,23 @@
 ### `Installation`
 ```
-usbname="sda1";
+usb="sda1";
 filepath="data";
-projectname="project-pascam";
+project="project-pascam";
 
-discordToken="OTc2NDA4NzUwMDcwMDU0OTQz.GG3EBk.cefwbv-r9RZNE5CAIVa-0DG-L7qNq7C0EqfOrI";
+discordToken="";
 
 
 
 if [ ! -e $filepath ]; then
 
    sudo mkdir $filepath;
-   sudo docker pull lxrbckl/$projectname
+   sudo docker pull lxrbckl/$project
 
 fi
 
 
-sudo mount "/dev/"$usbname $filepath
-sudo docker run -e discordToken=$token -v $filepath:$filepath $projectname
+sudo mount "/dev/"$usb $filepath
+sudo docker run -e discordToken=$discordToken -v $filepath:$filepath $project
 ```
 *`Why this particular method is important`*
 
