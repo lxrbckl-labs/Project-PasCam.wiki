@@ -3,7 +3,7 @@
 usbname="sda1";
 filepath="data";
 
-discordToken="OTc2NDA4NzUwMDcwMDU0OTQz.GG3EBk.cefwbv-r9RZNE5CAIVa-0DG-L7qNq7C0EqfOrI";
+discordToken="";
 
 
 
