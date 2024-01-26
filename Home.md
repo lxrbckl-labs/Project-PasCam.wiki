@@ -20,3 +20,9 @@ sudo docker run -e discordToken=$token -v $filepath:$filepath project-pascam
 ```
 *`Why this particular method is important`*
 
+
+### `Redundancy System`
+```
+
+```
+
