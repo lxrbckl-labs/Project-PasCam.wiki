@@ -1,4 +1,4 @@
-### Installation
+### `Installation`
 ```
 docker pull lxrbckl/project-pascam
 ```
