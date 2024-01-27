@@ -42,3 +42,22 @@ sudo mount "/dev/"$usb $backupfile;
 sudo cp -r $datafile/* $backupfile;
 ```
 *`Why this particular method is important; explain overriding default variables is available`*
+
+
+### `Backup System`
+```bash
+#!/bin/bash
+
+
+run=1;
+datafile='data';
+backupfile='backup';
+
+
+if [ $run -eq 1 ]; then
+
+  sudo cp $backupfile/* $datafile;
+
+fi
+```
+*`Why this particular method is important; explain overriding default variables is available`*
