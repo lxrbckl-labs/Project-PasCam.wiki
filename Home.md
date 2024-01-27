@@ -1,5 +1,5 @@
 ### `Installation`
-```
+```bash
 usb="sda1";
 datafile="data";
 project="project-pascam";
@@ -23,7 +23,7 @@ sudo docker run -e discordToken=$pDiscordToken -v $datafile:$datafile $project
 ---
 
 ### `Redundancy System`
-```
+```bash
 #!/bin/bash
 
 
