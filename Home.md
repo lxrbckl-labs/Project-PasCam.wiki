@@ -38,7 +38,7 @@ if [ ! -e $filepath ]; then
 
 fi
 
-sudo mount "/dev/"$usb $backupfile
-cp -r $datafile/* $backupfile;
+sudo mount "/dev/"$usb $backupfile;
+sudo cp -r $datafile/* $backupfile;
 ```
 *`Why this particular method is important; explain overriding default variables is available`*
