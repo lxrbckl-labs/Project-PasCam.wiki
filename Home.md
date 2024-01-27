@@ -27,6 +27,7 @@ sudo docker run -e discordToken=$pDiscordToken -v $datafile:$datafile $project
 #!/bin/bash
 
 
+usb='sdb1';
 datafile='data';
 backupfile='backup';
 
@@ -37,7 +38,7 @@ if [ ! -e $filepath ]; then
 
 fi
 
-
+sudo mount "/dev/"$usb $backupfile
 cp -r $datafile/* $backupfile;
 ```
 *`Why this particular method is important; explain overriding default variables is available`*
