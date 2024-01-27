@@ -1,5 +1,8 @@
 ### `Installation`
 ```bash
+#!/bin/bash
+
+
 usb="sda1";
 datafile="data";
 project="project-pascam";
