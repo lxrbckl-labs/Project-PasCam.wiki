@@ -56,7 +56,10 @@ backupfile='backup';
 
 if [ $run -eq 1 ]; then
 
+  sudo rm -r $datafile/*;
   sudo cp $backupfile/* $datafile;
+
+  echo 'Backup was successful.';
 
 fi
 ```
