@@ -20,6 +20,7 @@ sudo docker run -e discordToken=$pDiscordToken -v $datafile:$datafile $project
 ```
 *`Why this particular method is important; explain overriding default variables is available`*
 
+---
 
 ### `Redundancy System`
 ```
