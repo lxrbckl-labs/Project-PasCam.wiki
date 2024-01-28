@@ -36,7 +36,6 @@ sudo umount $usb;
 sleep 2
 sudo mount $usb $data;
 ```
-```
 *`why this feature is important`*
 
 ---
