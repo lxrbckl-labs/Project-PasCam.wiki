@@ -5,7 +5,7 @@
 
 usb="sda1";
 datafile="data";
-project="project-pascam";
+project="lxrbckl/project-pascam";
 
 pDiscordToken="";
 
@@ -13,7 +13,7 @@ pDiscordToken="";
 if [ ! -e $datafile ]; then
 
    sudo mkdir $datafile;
-   sudo docker pull lxrbckl/$project
+   sudo docker pull $project
 
 fi
 
