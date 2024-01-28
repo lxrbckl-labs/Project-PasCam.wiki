@@ -26,8 +26,17 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 
 ### `Autosave System`
 ```bash
+```bash
+#!/bin/bash
 
 
+data='data';
+usb='/dev/sda1';
+
+sudo umount $usb;
+sleep 2
+sudo mount $usb $data;
+```
 ```
 *`why this feature is important`*
 
