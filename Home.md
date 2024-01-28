@@ -47,18 +47,18 @@ sudo mount $usb $data;
 
 
 usb='/dev/sdb1';
-datafile='data';
-backupfile='backup';
+data='data';
+backup='backup';
 
 
-if [ ! -e $filepath ]; then
+if [ ! -e $backup ]; then
 
-  sudo mkdir $filepath;
+  sudo mkdir $backup;
 
 fi
 
-sudo mount $usb $backupfile;
-sudo cp -r $datafile/* $backupfile;
+sudo mount $usb $backup;
+sudo cp -r $data/* $backup;
 ```
 *`Why this particular method is important; explain overriding default variables is available`*
 
