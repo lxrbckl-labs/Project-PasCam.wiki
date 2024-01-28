@@ -82,4 +82,4 @@ sudo cp $workingfile/* $brokenfile;
 ---
 
 ### `Resources`
-> #### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-pascam/general)
+#### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-pascam/general)
