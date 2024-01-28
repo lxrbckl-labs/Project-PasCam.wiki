@@ -3,7 +3,7 @@
 #!/bin/bash
 
 
-usb="sda1";
+usb="/dev/sda1";
 datafile="data";
 project="lxrbckl/project-pascam";
 
@@ -18,7 +18,7 @@ if [ ! -e $datafile ]; then
 fi
 
 
-sudo mount "/dev/"$usb $datafile
+sudo mount $usb $datafile
 sudo docker run -e discordToken=$pDiscordToken -v $datafile:$datafile $project
 ```
 *`Why this particular method is important; explain overriding default variables is available; if this is your first time using docker, then you may have to preface this by running the command docker login`*
