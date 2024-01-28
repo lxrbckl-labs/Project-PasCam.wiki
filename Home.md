@@ -4,7 +4,7 @@
 
 
 usb="/dev/sda1";
-datafile="data";
+datafile=$PWD/data;
 project="lxrbckl/project-pascam";
 
 pDiscordToken="";
