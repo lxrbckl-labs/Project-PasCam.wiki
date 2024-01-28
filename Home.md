@@ -32,6 +32,7 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 data='data';
 usb='/dev/sda1';
 
+
 sudo umount $usb;
 sleep 2
 sudo mount $usb $data;
