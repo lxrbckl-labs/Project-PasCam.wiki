@@ -4,22 +4,22 @@
 
 
 usb="/dev/sda1";
-datafile=$PWD/data;
+data=$PWD/data;
 project="lxrbckl/project-pascam";
 
 pDiscordToken="";
 
 
-if [ ! -e $datafile ]; then
+if [ ! -e $data ]; then
 
-   sudo mkdir $datafile;
+   sudo mkdir $data;
    sudo docker pull $project
 
 fi
 
 
-sudo mount $usb $datafile
-sudo docker run -e discordToken=$pDiscordToken -v $datafile:$datafile $project
+sudo mount $usb $data
+sudo docker run -e discordToken=$pDiscordToken -v $data:/app/data $project
 ```
 *`Why this particular method is important; explain overriding default variables is available; if this is your first time using docker, then you may have to preface this by running the command docker login`*
 
