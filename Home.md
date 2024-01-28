@@ -24,6 +24,15 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 
 ---
 
+### `Autosave System`
+```bash
+
+
+```
+*`why this feature is important`*
+
+---
+
 ### `Redundancy System`
 ```bash
 #!/bin/bash
