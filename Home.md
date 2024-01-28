@@ -60,21 +60,16 @@ sudo cp -r $datafile/* $backupfile;
 #!/bin/bash
 
 
-run=1;
-datafile='data';
-backupfile='backup';
+brokenfile='data';
+workingfile='backup';
 
 
-if [ $run -eq 1 ]; then
+sudo rm -rf $brokenfile
 
-  sudo rm -r $datafile/*;
-  sudo cp $backupfile/* $datafile;
-
-  echo 'Backup was successful.';
-
-fi
+sudo mkdir $brokenfile
+sudo cp $workingfile/* $brokenfile;
 ```
-*`Why this particular method is important; explain overriding default variables is available`*
+*`Why this particular method is important; explain overriding default variables is available; replace directory names;`*
 
 ---
 
