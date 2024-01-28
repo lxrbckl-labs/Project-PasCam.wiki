@@ -18,8 +18,6 @@ if [ ! -e $data ]; then
 fi
 
 sudo mount $usb $data;
-# sudo docker stop $(sudo docker images);
-# sudo docker rmi -f $(sudo docker images -q)
 sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/data $project;
 ```
 *`Why this particular method is important; explain overriding default variables is available; if this is your first time using docker, then you may have to preface this by running the command docker login`*
