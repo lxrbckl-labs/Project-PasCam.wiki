@@ -3,8 +3,8 @@
 #!/bin/bash
 
 
-usb="/dev/sda1";
 data=$PWD/data;
+usb="/dev/sda1";
 project="lxrbckl/project-pascam";
 
 pDiscordToken="";
@@ -34,7 +34,7 @@ usb='/dev/sda1';
 
 
 sudo umount $usb;
-sleep 2
+sleep 2;
 sudo mount $usb $data;
 ```
 *`why this feature is important`*
