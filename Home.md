@@ -3,8 +3,8 @@
 #!/bin/bash
 
 
-data=$PWD/data;
 usb="/dev/sda1";
+data=/home/$(whoami)/data;
 project="lxrbckl/project-pascam";
 
 pDiscordToken="";
@@ -29,8 +29,8 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 #!/bin/bash
 
 
-data='data';
 usb='/dev/sda1';
+data=/home/$(whoami)/data;
 
 
 sudo umount $usb;
@@ -47,8 +47,8 @@ sudo mount $usb $data;
 
 
 usb='/dev/sdb1';
-data='data';
-backup='backup';
+data='/home/$(whoami)/data';
+backup='/home/$(whoami)/backup';
 
 
 if [ ! -e $backup ]; then
@@ -68,14 +68,14 @@ sudo cp -r $data/* $backup;
 #!/bin/bash
 
 
-brokenfile='data';
-workingfile='backup';
+data='/home/$(whoami)/data';
+backup='/home/$(whoami)/backup';
 
 
-sudo rm -rf $brokenfile
+sudo rm -rf $data
 
-sudo mkdir $brokenfile
-sudo cp $workingfile/* $brokenfile;
+sudo mkdir $data
+sudo cp $backup/* $data;
 ```
 *`Why this particular method is important; explain overriding default variables is available; replace directory names;`*
 
