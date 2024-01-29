@@ -79,7 +79,7 @@ backup=/home/$user/backup;
 sudo rm -rf $data
 
 sudo mkdir $data
-sudo cp $backup/* $data;
+sudo cp -r $backup/* $data;
 ```
 *`Why this particular method is important; explain overriding default variables is available; replace directory names;`*
 
