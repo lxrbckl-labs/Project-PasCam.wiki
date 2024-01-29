@@ -47,8 +47,8 @@ sudo mount $usb $data;
 
 
 usb='/dev/sdb1';
-data='/home/$(whoami)/data';
-backup='/home/$(whoami)/backup';
+data=/home/$(whoami)/data;
+backup=/home/$(whoami)/backup;
 
 
 if [ ! -e $backup ]; then
@@ -68,8 +68,8 @@ sudo cp -r $data/* $backup;
 #!/bin/bash
 
 
-data='/home/$(whoami)/data';
-backup='/home/$(whoami)/backup';
+data=/home/$(whoami)/data;
+backup=/home/$(whoami)/backup;
 
 
 sudo rm -rf $data
