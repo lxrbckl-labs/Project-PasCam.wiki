@@ -3,8 +3,9 @@
 #!/bin/bash
 
 
+user='';
 usb="/dev/sda1";
-data=/home/$(whoami)/data;
+data=/home/$user/data;
 project="lxrbckl/project-pascam";
 
 pDiscordToken="";
@@ -29,8 +30,9 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 #!/bin/bash
 
 
+user='';
 usb='/dev/sda1';
-data=/home/$(whoami)/data;
+data=/home/$user/data;
 
 
 sudo umount $usb;
@@ -46,9 +48,10 @@ sudo mount $usb $data;
 #!/bin/bash
 
 
+user='';
 usb='/dev/sdb1';
-data=/home/$(whoami)/data;
-backup=/home/$(whoami)/backup;
+data=/home/$user/data;
+backup=/home/$user/backup;
 
 
 if [ ! -e $backup ]; then
@@ -68,8 +71,9 @@ sudo cp -r $data/* $backup;
 #!/bin/bash
 
 
-data=/home/$(whoami)/data;
-backup=/home/$(whoami)/backup;
+user='';
+data=/home/$user/data;
+backup=/home/$user/backup;
 
 
 sudo rm -rf $data
