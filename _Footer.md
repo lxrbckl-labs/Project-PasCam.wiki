@@ -1,4 +1,5 @@
-### `This project is a heartfelt tribute to our beloved bunny, Tribble. Gone but not forgotten.`
+### `Dedication`
+> `This project is a heartfelt tribute to our beloved bunny, Tribble. Gone but not forgotten.`
 
 <p align="center">
   
