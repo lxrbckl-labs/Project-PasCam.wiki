@@ -31,13 +31,17 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 
 
 user='';
-usb='/dev/sda1';
+usb1='/dev/sda1';
+usb2='/dev/sdb1';
 data=/home/$user/data;
+backup=/home/$user/backup;
 
 
-sudo umount $usb;
+sudo umount $usb1;
+sudo umount $usb2
 sleep 2;
-sudo mount $usb $data;
+sudo mount $usb1 $data;
+sudo mount $usb2 $backup;
 ```
 *`why this feature is important`*
 
