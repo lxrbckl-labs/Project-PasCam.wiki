@@ -27,7 +27,7 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 ```bash
 
 ```
-*`REQUIRED`*
+*` `*
 
 ---
 
