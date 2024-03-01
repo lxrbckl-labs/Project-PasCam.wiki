@@ -136,7 +136,7 @@ projectPath=;
 sudo rm -r $projectPath/data/*
 sudo cp -r $projectPath/backup/* $projectPath/data/
 ```
-*` `*
+*`MANUAL`*
 
 ---
 
