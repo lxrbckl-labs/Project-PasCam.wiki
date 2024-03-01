@@ -42,7 +42,7 @@ fi
 sudo docker-compose -f $projectPath/docker-compose.yaml pull;
 sudo docker-compose -f $projectPath/docker-compose.yaml up;
 ```
-*` `*
+*`REQUIRED`*
 
 ### `Docker Compose`
 ```yaml
@@ -65,7 +65,7 @@ services:
     volumes:
       - /path/on/host:/app/data
 ```
-*` `*
+*`REQUIRED`*
 
 ---
 
