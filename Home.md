@@ -1,31 +1,69 @@
-### `Boot Script`
+## `Boot Script`
 ```bash
 #!/bin/bash
 
 
-user='';
-usb="/dev/sda1";
-data=/home/$user/data;
-project="lxrbckl/project-pascam";
+externalDataMount="/dev/sda1";
+externalBackupMount="/dev/sdc1";
 
-pDiscordToken="";
+projectPath="/home/highlander/PasCam";
 
 
-if [ ! -e $data ]; then
+# check if external data #
+if [ -n "$externalDataMount" ]; then
 
-   sudo mkdir $data;
-   sudo docker pull $project;
+  sudo mount $externalDataMount $projectPath/data;
 
 fi
 
-sudo mount $usb $data;
-sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/data $project;
+
+# check if external backup #
+if [ -n "$externalBackupMount" ]; then
+
+  sudo mount $externalBackupMount $projectPath/data;
+
+fi
+
+
+if [ ! -d "$projectPath/data" ]; then
+
+  sudo mkdir $projectPath/data;
+
+fi
+
+
+if [ ! -d "$projectPath/backup" ]; then
+
+  sudo mkdir $projectPath/backup;
+
+fi
+
+
+sudo docker-compose -f $projectPath/docker-compose.yaml pull;
+sudo docker-compose -f $projectPath/docker-compose.yaml up;
 ```
-*`Why this particular method is important; explain overriding default variables is available; if this is your first time using docker, then you may have to preface this by running the command docker login; be sure to make all of these files executable`*
+*` `*
 
-### `Docker Compose`
+## `Docker Compose`
 ```bash
+version: '3.8'
 
+services:
+  pascam:
+    restart: "no"
+    image: lxrbckl/project-pascam:latest
+    environment:
+      - discordToken=
+
+      - guildId=
+      - channelId=
+      - applicationId=
+
+      - maxMembers=15
+      - dataFilePath=/data/
+
+    volumes:
+      - /path/on/host:/app/data
 ```
 *` `*
 
@@ -33,21 +71,7 @@ sudo docker run -d --restart no -e discordToken=$pDiscordToken -v $data:/app/dat
 
 ### `Autosave System`
 ```bash
-#!/bin/bash
 
-
-user='';
-usb1='/dev/sda1';
-usb2='/dev/sdb1';
-data=/home/$user/data;
-backup=/home/$user/backup;
-
-
-sudo umount $usb1;
-sudo umount $usb2
-sleep 2;
-sudo mount $usb1 $data;
-sudo mount $usb2 $backup;
 ```
 *`RECOMMENDED`*
 
@@ -55,23 +79,7 @@ sudo mount $usb2 $backup;
 
 ### `Redundancy System`
 ```bash
-#!/bin/bash
 
-
-user='';
-usb='/dev/sdb1';
-data=/home/$user/data;
-backup=/home/$user/backup;
-
-
-if [ ! -e $backup ]; then
-
-  sudo mkdir $backup;
-
-fi
-
-sudo mount $usb $backup;
-sudo cp -r $data/* $backup;
 ```
 *`RECOMMENDED`*
 
