@@ -1,4 +1,4 @@
-## `Boot Script`
+### `Boot Script`
 ```bash
 #!/bin/bash
 
@@ -44,7 +44,7 @@ sudo docker-compose -f $projectPath/docker-compose.yaml up;
 ```
 *` `*
 
-## `Docker Compose`
+### `Docker Compose`
 ```yaml
 version: '3.8'
 
@@ -75,29 +75,15 @@ services:
 ```
 *`RECOMMENDED`*
 
----
-
-### `Redundancy System`
+### `Backup System`
 ```bash
 
 ```
 *`RECOMMENDED`*
 
-
-### `Backup System`
+### `Reload System`
 ```bash
-#!/bin/bash
 
-
-user='';
-data=/home/$user/data;
-backup=/home/$user/backup;
-
-
-sudo rm -rf $data
-
-sudo mkdir $data
-sudo cp -r $backup/* $data;
 ```
 *`Why this particular method is important; explain overriding default variables is available; replace directory names;`*
 
