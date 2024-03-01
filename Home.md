@@ -71,13 +71,57 @@ services:
 
 ### `Autosave System`
 ```bash
+#!/bin/bash
 
+
+sleepAmount=2;
+
+externalDataMount=;
+externalBackupMount=;
+
+projectPath=;
+
+
+# check if external data #
+if [ -n "$externalDataMount" ]; then
+
+  sudo umount $projectPath/data;
+  sleep $sleepAmount;
+  sudo mount $externalDataMount $projectPath/data;
+
+fi
+
+
+# check if external backup #
+if [ -n "$externalBackupMount" ]; then
+
+  sudo umount $projectPath/backup;
+  sleep $sleepAmount;
+  sudo mount $externalBackupMount $projectPath/backup;
+
+fi
 ```
 *`RECOMMENDED`*
 
 ### `Backup System`
 ```bash
+#!/bin/bash
 
+
+sleepAmount=2;
+externalBackupMount=;
+projectPath=;
+
+
+if [ -n "$externalBackupMount" ]; then
+
+  sudo cp -r $projectPath/data/* $projectPath/backup;
+
+  sudo umount $projectPath/backup;
+  sleep $sleepAmount;
+  sudo mount $externalBackupMount $projectPath/backup;
+
+fi
 ```
 *`RECOMMENDED`*
 
