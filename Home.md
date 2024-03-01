@@ -45,7 +45,7 @@ sudo docker-compose -f $projectPath/docker-compose.yaml up;
 *` `*
 
 ## `Docker Compose`
-```bash
+```yaml
 version: '3.8'
 
 services:
