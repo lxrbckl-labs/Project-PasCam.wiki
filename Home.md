@@ -43,7 +43,7 @@ sleep 2;
 sudo mount $usb1 $data;
 sudo mount $usb2 $backup;
 ```
-*`why this feature is important`*
+*`RECOMMENDED`*
 
 ---
 
@@ -67,7 +67,7 @@ fi
 sudo mount $usb $backup;
 sudo cp -r $data/* $backup;
 ```
-*`Why this particular method is important; explain overriding default variables is available`*
+*`RECOMMENDED`*
 
 
 ### `Backup System`
