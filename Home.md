@@ -127,9 +127,16 @@ fi
 
 ### `Reload System`
 ```bash
+#!/bin/bash
 
+
+projectPath=;
+
+
+sudo rm -r $projectPath/data/*
+sudo cp -r $projectPath/backup/* $projectPath/data/
 ```
-*`Why this particular method is important; explain overriding default variables is available; replace directory names;`*
+*` `*
 
 ---
 
