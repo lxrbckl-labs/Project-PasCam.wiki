@@ -20,7 +20,7 @@ fi
 # check if external backup #
 if [ -n "$externalBackupMount" ]; then
 
-  sudo mount $externalBackupMount $projectPath/data;
+  sudo mount $externalBackupMount $projectPath/backup;
 
 fi
 
