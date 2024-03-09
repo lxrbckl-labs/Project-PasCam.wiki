@@ -50,7 +50,6 @@ version: '3.8'
 
 services:
   pascam:
-    restart: "no"
     image: lxrbckl/project-pascam:latest
     environment:
       - discordToken=
