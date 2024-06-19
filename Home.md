@@ -1,5 +1,8 @@
-### `Boot Script`
-```bash
+## Boot Script
+
+*`boot.sh`* **`REQUIRED`**
+> `variable` **`required?`** `variable purpose`
+```sh
 #!/bin/bash
 
 
@@ -42,10 +45,14 @@ fi
 sudo docker-compose -f $projectPath/docker-compose.yaml pull;
 sudo docker-compose -f $projectPath/docker-compose.yaml up;
 ```
-*`REQUIRED`*
 
-### `Docker Compose`
-```yaml
+---
+
+## Docker Compose
+
+*`docker-compose.yml`* **`REQUIRED`**
+> `variable` **`required?`** `variable purpose`
+```yml
 version: '3.8'
 
 services:
@@ -64,11 +71,13 @@ services:
     volumes:
       - /path/on/host:/app/data
 ```
-*`REQUIRED`*
 
 ---
 
-### `Autosave System`
+## Autosave System
+
+*`autosave.sh`*
+> `variable` **`required?`** `variable purpose`
 ```bash
 #!/bin/bash
 
@@ -100,10 +109,14 @@ if [ -n "$externalBackupMount" ]; then
 
 fi
 ```
-*`RECOMMENDED`*
 
-### `Backup System`
-```bash
+---
+
+## Backup System
+
+*`backup.sh`*
+> `variable` **`required?`** `variable purpose`
+```sh
 #!/bin/bash
 
 
@@ -122,9 +135,13 @@ if [ -n "$externalBackupMount" ]; then
 
 fi
 ```
-*`RECOMMENDED`*
 
-### `Reload System`
+---
+
+## Reload System
+
+*`autosave.sh`*
+> `variable` **`required?`** `variable purpose`
 ```bash
 #!/bin/bash
 
@@ -139,4 +156,5 @@ sudo cp -r $projectPath/backup/* $projectPath/data/
 
 ---
 
-### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-pascam/general)
+## Resources
+[`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-pascam/general)
