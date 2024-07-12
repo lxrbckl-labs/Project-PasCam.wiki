@@ -1,9 +1,8 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project PasCam
+> Encrypt and share passwords using a Discord bot.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
